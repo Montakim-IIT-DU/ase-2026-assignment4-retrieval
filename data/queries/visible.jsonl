@@ -48,3 +48,13 @@
 {"qid": "q048", "query": "convocation gown collection", "user_role": "student", "relevant": [], "slice": "no_answer"}
 {"qid": "q049", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
 {"qid": "q050", "query": "BSSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "stale"}
+{"qid": "s001", "query": "SPL-3 demo video submission deadline", "user_role": "student", "relevant": ["IIT-2026-112"], "slice": "english"}
+{"qid": "s002", "query": "student gym membership fee", "user_role": "student", "relevant": [], "slice": "no_answer"}
+{"qid": "s003", "query": "কোর্স নিবন্ধন কবে শেষ হবে", "user_role": "student", "relevant": ["IIT-2026-115"], "slice": "bangla"}
+{"qid": "s004", "query": "উত্তরা রুটের বাস কখন ছাড়ে", "user_role": "student", "relevant": ["IIT-2026-103"], "slice": "bangla"}
+{"qid": "s005", "query": "re-evaluation er fee koto taka", "user_role": "student", "relevant": ["IIT-2026-110"], "slice": "banglish"}
+{"qid": "s006", "query": "internship final report kobe jama dite hobe", "user_role": "student", "relevant": ["IIT-2026-100"], "slice": "banglish"}
+{"qid": "s007", "query": "what is happening on 9 January 2027", "user_role": "student", "relevant": ["IIT-2026-090"], "slice": "date"}
+{"qid": "s008", "query": "7th semester CSE 4103 midterm room", "user_role": "student", "relevant": ["IIT-2026-088"], "slice": "stale"}
+{"qid": "s009", "query": "মেধা বৃত্তির জন্য কত সিজিপিএ লাগবে", "user_role": "student", "relevant": ["IIT-2026-131"], "slice": "bangla→english"}
+{"qid": "s010", "query": "CSE 4116 lab final exam date", "user_role": "student", "relevant": ["IIT-2026-130"], "slice": "table"}
